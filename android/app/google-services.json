@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "964667974664",
+    "project_id": "chatx-3559f",
+    "storage_bucket": "chatx-3559f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964667974664:android:67cc683fe87773d8335dbd",
+        "android_client_info": {
+          "package_name": "com.example.chatx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8a2tWwlLVQxqUEMejzoQKb0dR7g2oUWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
